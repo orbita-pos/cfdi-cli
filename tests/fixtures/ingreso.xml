@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd" Version="4.0" Serie="F" Folio="1001" Fecha="2024-06-15T09:45:30" Sello="GqDjhrSbEDP5mXfOPjQaMLeWKJBCm9q0LmZIQIQBJpJz4aFfMbvXqJi3P2MT08c9FxKj3L1XgRJnN2YriA0C9PKELBnLM8FIPXQxRCGrH2LdVoE2J7POThKjJNpTqCYmvMm0aK8NEfOQ5cK9y2G3qx0uPJxFMM6CjJ0qPHLlDqA=" NoCertificado="30001000000500003416" Certificado="MIIFuzCCA6OgAwIBAgIUMzAwMDEwMDAwMDA1MDAwMDM0MTYwDQYJKoZIhvcNAQELBQAwggErMQ8wDQYDVQQDDAZBQyBVQVQxLjAsBgNVBAoMJVNFUlZJQ0lPIERFIEFETUlOSVNUUkFDSU9OIFRSSUJVVEFSSUExGjAYBgNVBAsMEVNBVC1JRVMgQXV0aG9yaXR5" FormaPago="03" SubTotal="15000.00" Descuento="0.00" Moneda="MXN" Total="17400.00" TipoDeComprobante="I" MetodoPago="PUE" LugarExpedicion="44100" Exportacion="01">
+  <cfdi:Emisor Rfc="EKU9003173C9" Nombre="ESCUELA KEMPER URGATE SA DE CV" RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="XAXX010101000" Nombre="PUBLICO EN GENERAL" DomicilioFiscalReceptor="44100" RegimenFiscalReceptor="616" UsoCFDI="S01"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="01010101" NoIdentificacion="PROD001" Cantidad="10" ClaveUnidad="H87" Unidad="Pieza" Descripcion="Laptop HP ProBook 450 G10" ValorUnitario="1500.00" Importe="15000.00" Descuento="0.00" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="15000.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="2400.00"/>
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="2400.00">
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="15000.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="2400.00"/>
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" Version="1.1" UUID="7E5FD72B-13A1-4B84-B6F7-1E5F2A4D78C9" FechaTimbrado="2024-06-15T09:46:15" RfcProvCertif="SAT970701NN3" SelloCFD="GqDjhrSbEDP5mXfOPjQaMLeWKJBCm9q0LmZIQIQBJpJz4aFfMbvXqJi3P2MT08c9FxKj3L1XgRJnN2YriA0C9PKELBnLM8FIPXQxRCGrH2LdVoE2J7POThKjJNpTqCYmvMm0aK8NEfOQ5cK9y2G3qx0uPJxFMM6CjJ0qPHLlDqA=" NoCertificadoSAT="00001000000607888108" SelloSAT="k8GBHSE0Dv3LwgZ1LzXPzQFMYMO9OV9DrTO+5qDJTXcU4VpGkT6SNF5Bj0mPP+cqvRWwCx8P9OGmEj3eMgJJl5lWk=="/>
+  </cfdi:Complemento>
+</cfdi:Comprobante>

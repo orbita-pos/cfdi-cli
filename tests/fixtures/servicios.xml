@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Version="4.0" Serie="SRV" Folio="2450" Fecha="2024-08-01T12:00:00" Sello="mN5bJ2cF8gD0eA4iO6sW1zX3vB7nM9kL2jH5fG8dC0bA3eR6tYuL3QwRpKx7v9H" NoCertificado="30001000000500003416" Certificado="MIIFuzCCA6OgAwIBAgIUMzAwMDEwMDAwMDA1MDAwMDM0MTYw" FormaPago="99" SubTotal="45000.00" Moneda="MXN" Total="46980.00" TipoDeComprobante="I" MetodoPago="PPD" LugarExpedicion="01000" Exportacion="01">
+  <cfdi:Emisor Rfc="IIA040805DZ4" Nombre="INDUSTRIAS INTEGRALES DE ACERO SA DE CV" RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="EKU9003173C9" Nombre="ESCUELA KEMPER URGATE SA DE CV" DomicilioFiscalReceptor="44100" RegimenFiscalReceptor="601" UsoCFDI="G03"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="80161500" NoIdentificacion="SRV-CONSUL" Cantidad="1" ClaveUnidad="E48" Unidad="Servicio" Descripcion="Consultoria en implementacion de sistema ERP - Fase 1" ValorUnitario="25000.00" Importe="25000.00" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="25000.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="4000.00"/>
+        </cfdi:Traslados>
+        <cfdi:Retenciones>
+          <cfdi:Retencion Base="25000.00" Impuesto="001" TipoFactor="Tasa" TasaOCuota="0.100000" Importe="2500.00"/>
+          <cfdi:Retencion Base="25000.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.106667" Importe="2666.67"/>
+        </cfdi:Retenciones>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="81112100" NoIdentificacion="SRV-MANT" Cantidad="3" ClaveUnidad="E48" Unidad="Servicio" Descripcion="Mantenimiento mensual de servidores" ValorUnitario="5000.00" Importe="15000.00" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="15000.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="2400.00"/>
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="43233500" NoIdentificacion="LIC-ANUAL" Cantidad="5" ClaveUnidad="E48" Unidad="Servicio" Descripcion="Licencia anual de software de contabilidad" ValorUnitario="1000.00" Importe="5000.00" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="5000.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="800.00"/>
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="7200.00" TotalImpuestosRetenidos="5166.67">
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="45000.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="7200.00"/>
+    </cfdi:Traslados>
+    <cfdi:Retenciones>
+      <cfdi:Retencion Impuesto="001" Importe="2500.00"/>
+      <cfdi:Retencion Impuesto="002" Importe="2666.67"/>
+    </cfdi:Retenciones>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" Version="1.1" UUID="A1234567-B890-C123-D456-E78901234567" FechaTimbrado="2024-08-01T12:01:30" RfcProvCertif="SAT970701NN3" SelloCFD="mN5bJ2cF8gD0eA4iO6sW1zX3vB7nM9kL2jH5fG8dC0bA3eR6tYuL3QwRpKx7v9H" NoCertificadoSAT="00001000000607888108" SelloSAT="qW3eR4tY5uI6oP7aS8dF9gH0jK1lZ2xC3vB4nM5=="/>
+  </cfdi:Complemento>
+</cfdi:Comprobante>

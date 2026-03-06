@@ -1,0 +1,30 @@
+[package]
+name = "cfdi-cli"
+version = "0.1.0"
+edition = "2021"
+description = "CLI tool to parse, validate and convert Mexican CFDI 4.0 electronic invoices"
+license = "MIT"
+repository = "https://github.com/orbita-pos/cfdi-cli"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+quick-xml = "0.37"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+csv = { version = "1", optional = true }
+clap = { version = "4", features = ["derive"], optional = true }
+colored = { version = "3", optional = true }
+wasm-bindgen = { version = "0.2", optional = true }
+
+[features]
+default = ["cli"]
+cli = ["csv", "clap", "colored"]
+wasm = ["wasm-bindgen"]
+
+[dev-dependencies]
+assert_cmd = "2"
+predicates = "3"
+tempfile = "3"
+csv = "1"
