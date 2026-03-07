@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="580" font-family="'Cascadia Code','JetBrains Mono','Fira Code',monospace" font-size="13">
+  <style>
+    .bg { fill: #1e1e2e; }
+    .bar { fill: #313244; }
+    .btn-r { fill: #f38ba8; }
+    .btn-y { fill: #f9e2af; }
+    .btn-g { fill: #a6e3a1; }
+    .title { fill: #cdd6f4; font-size: 13px; }
+    .prompt { fill: #89b4fa; }
+    .cmd { fill: #cdd6f4; }
+    .dim { fill: #6c7086; }
+    .green { fill: #a6e3a1; }
+    .cyan { fill: #89dceb; }
+    .yellow { fill: #f9e2af; }
+    .magenta { fill: #cba6f7; }
+    .blue { fill: #89b4fa; }
+    .bold { fill: #cdd6f4; font-weight: bold; }
+    .red { fill: #f38ba8; }
+    @keyframes type1 { 0%,15% { opacity: 0; } 16% { opacity: 1; } }
+    @keyframes type2 { 0%,40% { opacity: 0; } 41% { opacity: 1; } }
+    @keyframes type3 { 0%,70% { opacity: 0; } 71% { opacity: 1; } }
+    .phase1 { animation: type1 12s infinite; }
+    .phase2 { animation: type2 12s infinite; }
+    .phase3 { animation: type3 12s infinite; }
+  </style>
+
+  <!-- Window -->
+  <rect class="bg" width="800" height="580" rx="10"/>
+  <rect class="bar" width="800" height="36" rx="10"/>
+  <rect class="bg" x="0" y="26" width="800" height="10"/>
+  <circle class="btn-r" cx="20" cy="18" r="6"/>
+  <circle class="btn-y" cx="40" cy="18" r="6"/>
+  <circle class="btn-g" cx="60" cy="18" r="6"/>
+  <text class="title" x="400" y="22" text-anchor="middle">cfdi-cli - Terminal</text>
+
+  <!-- Command: info -->
+  <g class="phase1">
+    <text class="prompt" x="16" y="62">$</text>
+    <text class="cmd" x="30" y="62">cfdi-cli info factura.xml</text>
+    <text class="dim" x="16" y="82">==================================================</text>
+    <text x="16" y="102"><tspan class="bold">  UUID:</tspan><tspan class="cyan"> A1234567-B890-C123-D456-E78901234567</tspan></text>
+    <text x="16" y="122"><tspan class="bold">  Fecha:</tspan><tspan class="cmd"> 2024-08-01T12:00:00</tspan></text>
+    <text x="16" y="142"><tspan class="bold">  Tipo:</tspan><tspan class="cmd"> Ingreso (I)</tspan></text>
+    <text x="16" y="162"><tspan class="bold">  Serie:</tspan><tspan class="cmd"> SRV</tspan><tspan class="bold">  Folio:</tspan><tspan class="cmd"> 2450</tspan></text>
+    <text x="16" y="182"><tspan class="bold">  Emisor:</tspan><tspan class="cmd"> IIA040805DZ4 - INDUSTRIAS INTEGRALES DE ACERO</tspan></text>
+    <text x="16" y="202"><tspan class="bold">  Receptor:</tspan><tspan class="cmd"> EKU9003173C9 - ESCUELA KEMPER URGATE</tspan></text>
+    <text x="16" y="222"><tspan class="bold">  Total:</tspan><tspan class="bold"> $46980.00</tspan><tspan class="cmd"> MXN</tspan></text>
+    <text class="dim" x="16" y="242">==================================================</text>
+  </g>
+
+  <!-- Command: summary -->
+  <g class="phase2">
+    <text class="prompt" x="16" y="275">$</text>
+    <text class="cmd" x="30" y="275">cfdi-cli summary ./facturas/</text>
+    <text class="cyan" x="16" y="300" font-weight="bold">  RESUMEN DE CFDIS</text>
+    <text class="dim" x="16" y="316">  ==================================================</text>
+    <text class="cmd" x="16" y="336">    Archivos procesados: 4/4</text>
+    <text class="bold" x="16" y="360">    Por tipo:</text>
+    <text class="cmd" x="16" y="378">      Ingreso: 3    Egreso: 1</text>
+    <text class="bold" x="16" y="402">    Totales:</text>
+    <text x="16" y="420"><tspan class="green">      Ingresos:</tspan><tspan class="cmd"> $69,600.00</tspan></text>
+    <text x="16" y="438"><tspan class="red">      Egresos:</tspan><tspan class="cmd"> $4,060.00</tspan></text>
+    <text x="16" y="456"><tspan class="yellow">      IVA:</tspan><tspan class="cmd"> $10,880.00</tspan></text>
+    <text x="16" y="474"><tspan class="bold">      Neto:</tspan><tspan class="bold"> $65,540.00</tspan></text>
+  </g>
+
+  <!-- Command: validate -->
+  <g class="phase3">
+    <text class="prompt" x="16" y="510">$</text>
+    <text class="cmd" x="30" y="510">cfdi-cli validate factura.xml</text>
+    <text x="16" y="535"><tspan class="green" font-weight="bold">  VALIDO</tspan><tspan class="cmd"> factura.xml</tspan></text>
+    <text class="dim" x="16" y="560">  Procesado en 0.2ms</text>
+  </g>
+</svg>
